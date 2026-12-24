@@ -1,0 +1,5 @@
+# PMO Inventory Log
+| Item     | Quantity |
+|----------|----------|
+| Laptop   | 10       |
+| Monitor  | 5        |
